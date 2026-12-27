@@ -1,2 +1,3 @@
-<img src="../Haldroid-Logo.svg" width="300" alt="Haldroid">
+<img src="../Haldroid-Logo.svg" width="500" alt="Haldroid">
+
 ---
